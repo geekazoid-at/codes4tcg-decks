@@ -1,0 +1,35 @@
+Pokémon: 10
+2 Mega Charizard Y ex ASC 22
+2 Latias ex SSP 239
+1 Meowth ex POR 121
+1 Fezandipiti ex ASC 288
+1 Charmeleon PFL 12
+2 Talonflame ex DLR 124
+1 Mega Charizard X ex PFL 125
+4 Mega Kangaskhan ex MEG 182
+2 Oricorio ex MEP 24
+4 Charmander PFL 11
+
+Trainer: 16
+4 Ultra Ball PLF 122
+3 Rare Candy PLB 105
+1 Night Stretcher MEG 173
+2 Lillie's Determination MEG 169
+2 Legendary Pyroduct DLR 95
+1 Cyrano SSP 230
+3 Hilda WHT 171
+1 Special Red Card CRI 113
+1 Switch PFL 123
+1 Unfair Stamp TWM 165
+2 Legendary Pyroduct DLR 94
+2 Poké Pad POR 113
+2 Judge LOT 209
+1 Energy Retrieval CRI 108
+1 Boss's Orders RCL 189
+1 Firebreather PFL 119
+
+Energy: 2
+4 Ignition Energy PFL 124
+8 Basic {R} Energy MEE 10
+
+Total Cards: 60
