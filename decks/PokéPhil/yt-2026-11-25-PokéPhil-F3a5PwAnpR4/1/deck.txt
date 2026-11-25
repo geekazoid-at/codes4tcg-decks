@@ -1,0 +1,30 @@
+Pokémon: 7
+1 Shaymin DRI 10
+2 Trumbeak PBL 67
+2 Tatsugiri TWM 131
+1 Patrat CRI 70
+4 Pikipek PBL 66
+2 Fan Rotom SCR 118
+4 Toucannon PBL 68
+
+Trainer: 14
+4 Air Balloon ASC 181
+1 Night Stretcher ASC 196
+4 Buddy-Buddy Poffin TEF 144
+3 Lillie's Determination MEG 119
+4 Hassel TWM 151
+4 Poké Pad POR 81
+2 Battle Cage PFL 85
+2 Boss's Orders MEG 114
+1 Aarune DLR 125
+1 Secret Box TWM 163
+2 Legendary Summit DLR 97
+2 Sacred Ash DRI 168
+2 Legendary Summit DLR 96
+4 Rare Candy MEG 125
+
+Energy: 2
+4 Mist Energy TEF 161
+4 Spiky Energy JTG 159
+
+Total Cards: 60
