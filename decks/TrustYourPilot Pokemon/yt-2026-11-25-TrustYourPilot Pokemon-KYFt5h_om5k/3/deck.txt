@@ -1,0 +1,31 @@
+Pokémon: 8
+2 Articuno 30C 18
+2 Zapdos 30C 55
+1 Tatsugiri TWM 131
+2 Latias ex SSP 76
+1 Fezandipiti ex SFA 38
+2 Moltres 30C 11
+1 Budew PRE 4
+2 Mega Rayquaza ex DLR 84
+
+Trainer: 14
+2 Crispin SCR 133
+4 Lillie's Determination MEG 119
+2 Pokégear 3.0 BLK 84
+4 Adventure Lantern DLR 90
+2 Boss's Orders MEG 114
+4 Energy Switch MEG 115
+1 Special Red Card CRI 82
+1 Night Stretcher SFA 61
+1 Judge POR 76
+1 Levincia JTG 150
+4 Team Rocket's Petrel DRI 176
+1 Precious Trolley SSP 185
+4 Team Rocket's Transceiver DRI 178
+1 Mega Signal MEG 121
+
+Energy: 2
+8 Basic {L} Energy MEE 4
+7 Basic {R} Energy MEE 2
+
+Total Cards: 60

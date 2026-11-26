@@ -1,0 +1,28 @@
+Pokémon: 7
+1 Meowth ex POR 62
+3 Iono's Wattrel JTG 54
+2 Iono's Voltorb JTG 47
+3 Iono's Tadbulb JTG 52
+3 Iono's Kilowattrel JTG 55
+3 Iono's Bellibolt ex JTG 53
+2 Mega Rayquaza ex DLR 84
+
+Trainer: 11
+3 Canari ASC 185
+1 Air Balloon ASC 181
+1 Night Stretcher ASC 196
+3 Buddy-Buddy Poffin TEF 144
+1 Energy Retrieval SVI 171
+4 Lillie's Determination MEG 119
+3 Boss's Orders MEG 114
+3 Energy Switch MEG 115
+4 Ultra Ball MEG 131
+1 Judge POR 76
+3 Levincia JTG 150
+
+Energy: 3
+12 Basic {L} Energy MEE 4
+3 Basic {R} Energy MEE 2
+1 Legacy Energy TWM 167
+
+Total Cards: 60

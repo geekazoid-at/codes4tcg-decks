@@ -1,0 +1,25 @@
+Pokémon: 5
+1 Meowth ex POR 62
+3 Spoink MEG 62
+3 Mega Rayquaza ex DLR 84
+3 Grumpig MEG 63
+4 Cinderace MEG 28
+
+Trainer: 11
+2 Academy at Night SFA 54
+2 Brock's Scouting JTG 146
+4 Lillie's Determination MEG 119
+4 Poké Pad POR 81
+1 Air Balloon BLK 79
+2 Boss's Orders MEG 114
+4 Ultra Ball MEG 131
+1 Hero's Cape TEF 152
+2 Dawn PFL 87
+3 Strange Timepiece MEG 128
+1 Energy Recycler AOR 72
+
+Energy: 2
+10 Basic {L} Energy MEE 4
+10 Basic {R} Energy MEE 2
+
+Total Cards: 60
