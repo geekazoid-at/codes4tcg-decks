@@ -1,0 +1,33 @@
+Pokémon: 7
+2 Azurill DLR 80
+2 Misty's Magikarp DRI 48
+3 Budew PRE 4
+4 Poltchageist PBL 5
+4 Igglybuff 30C 120
+1 Shaymin DRI 10
+2 Ethan's Pichu DRI 71
+
+Trainer: 17
+4 Boss's Orders RCL 189
+2 Hassel TWM 205
+2 Iris's Fighting Spirit JTG 180
+2 Legendary Summit DLR 97
+4 Lillie's Determination MEG 169
+1 Brave Bangle PBL 104
+4 Buddy-Buddy Poffin MEG 167
+1 Pokégear 3.0 UNB 233
+4 Night Stretcher MEG 173
+1 Aarune DLR 139
+2 Gwynn PBL 119
+2 Legendary Summit DLR 96
+3 Poké Pad POR 113
+2 Special Red Card CRI 113
+1 Sacred Ash POR 115
+2 Brave Bangle WHT 80
+1 Battle Cage PFL 116
+
+Energy: 2
+1 Legacy Energy TWM 167
+3 Mist Energy TEF 161
+
+Total Cards: 60

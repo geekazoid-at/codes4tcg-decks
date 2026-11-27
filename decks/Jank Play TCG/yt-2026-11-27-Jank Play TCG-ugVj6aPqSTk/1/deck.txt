@@ -1,0 +1,27 @@
+Pokémon: 6
+2 Fletchinder SCR 122
+4 Talonflame POR 91
+2 Latias ex SSP 239
+4 Fletchling POR 66
+4 Talonflame ex DLR 124
+4 Mega Kangaskhan ex MEG 182
+
+Trainer: 12
+3 Battle Cage PFL 116
+2 Ultra Ball ASC 264
+3 Night Stretcher MEG 173
+3 Cyrano SSP 230
+2 Boss's Orders LOR-TG 24
+4 Judge SIT-TG 25
+3 Rare Candy GRI 165
+2 Legendary Summit DLR 97
+3 Poké Pad POR 113
+4 Lillie's Determination MEG 184
+2 Legendary Summit DLR 96
+4 Custom Vest DLR 91
+
+Energy: 2
+4 Ignition Energy WHT 86
+1 Neo Upper Energy TEF 162
+
+Total Cards: 60
