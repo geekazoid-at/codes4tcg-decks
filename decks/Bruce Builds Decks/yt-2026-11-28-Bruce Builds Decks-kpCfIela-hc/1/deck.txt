@@ -1,0 +1,29 @@
+Pokémon: 14
+4 Teal Mask Ogerpon ex TWM 25
+2 Cherubi 30C 6
+2 Cherrim 30C 7
+2 Mega Kangaskhan ex MEG 104
+2 Mega Heracross ex PFL 4
+1 Latias ex SSP 76
+1 Fezandipiti ex SFA 38
+
+Trainer: 34
+4 Lillie's Determination MEG 119
+2 Cyrano SSP 170
+2 Boss's Orders MEG 114
+1 Fennel BLK 82
+1 Ciphermaniac's Codebreaking TEF 145
+4 Bug Catching Set TWM 143
+4 Jumbo Ice Cream PFL 91
+4 Ultra Ball MEG 131
+3 Energy Switch SVI 173
+2 Poké Pad ASC 198
+2 Night Stretcher ASC 196
+1 Hero's Cape TEF 152
+2 Legendary Trench DLR 99
+2 Legendary Trench DLR 98
+
+Energy: 12
+12 Basic {G} Energy SVE 1
+
+Total Cards: 60
