@@ -1,0 +1,30 @@
+Pokémon: 9
+2 Solrock MEG 75
+1 Psyduck ASC 39
+3 Jangmo-o DLR 73
+3 Kommo-o DLR 75
+2 Lunatone MEG 74
+2 Raging Bolt ex TEF 123
+1 Raging Bolt SCR 111
+1 Fezandipiti ex SFA 38
+2 Hakamo-o DLR 74
+
+Trainer: 12
+3 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+4 Poké Pad POR 81
+1 Air Balloon BLK 79
+1 Battle Cage PFL 85
+3 Boss's Orders MEG 114
+2 Energy Recycler DRI 164
+2 Night Stretcher SFA 61
+2 Ultra Ball MEG 131
+2 Judge POR 76
+1 Unfair Stamp TWM 165
+3 Rare Candy MEG 125
+
+Energy: 2
+6 Basic {L} Energy MEE 4
+9 Basic {F} Energy MEE 6
+
+Total Cards: 60
