@@ -1,0 +1,10 @@
+Pokémon: 20
+20 Snorlax ex SVP 130
+
+Trainer: 20
+20 Professor's Research SVI 189
+
+Energy: 20
+20 Basic Water Energy SVE 3
+
+Total Cards: 60
