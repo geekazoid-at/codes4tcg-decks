@@ -1,0 +1,40 @@
+Pokémon: 10
+1 Zweilous SSP 118
+2 Deino SSP 117
+4 Mega Kangaskhan ex MEG 182
+1 Munkidori SFA 72
+1 Fezandipiti ex ASC 288
+3 Talonflame ex DLR 124
+1 Meowth ex POR 121
+2 Hydreigon ex SSP 223
+1 Lillie's Clefairy ex JTG 173
+2 Latias ex SSP 239
+
+Trainer: 18
+2 Boss's Orders RCL 189
+3 Crispin SCR 164
+2 Lillie's Determination MEG 169
+2 Buddy-Buddy Poffin MEG 167
+1 Legendary Pyroduct DLR 95
+2 Rare Candy PLB 105
+1 Rosa's Encouragement POR 123
+1 Dawn PFL 129
+2 Switch PFL 123
+4 Ultra Ball PLF 122
+1 Counter Gain ASC 259
+1 Night Stretcher MEG 173
+1 Area Zero Underdepths SCR 174
+3 Hilda WHT 171
+1 Judge LOT 209
+1 Legendary Pyroduct DLR 94
+1 Special Red Card CRI 113
+1 Cyrano SSP 230
+
+Energy: 5
+1 Basic {M} Energy MEE 16
+4 Ignition Energy PFL 124
+3 Basic {D} Energy MEE 15
+3 Basic {P} Energy MEE 13
+1 Neo Upper Energy TEF 162
+
+Total Cards: 60
