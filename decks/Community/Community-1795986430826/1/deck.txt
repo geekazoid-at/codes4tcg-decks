@@ -1,0 +1,40 @@
+Pokémon: 9
+1 Mow Rotom DRI 9
+1 Rotom ex PFL 29
+1 Heat Rotom ex DLR 23
+1 Wash Rotom DRI 61
+2 Rotom DRI 77
+1 Heat Rotom DRI 43
+1 Heat Rotom ex DLR 119
+2 Rotom ASC 92
+1 Rotom ex PFL 111
+
+Trainer: 20
+1 Adventure Lantern DLR 90
+1 Counter Gain ASC 186
+1 Team Rocket's Watchtower DRI 180
+2 Air Balloon ASC 181
+1 Iris's Fighting Spirit JTG 149
+3 Mega Rayquaza Cap DLR 100
+1 Sacred Charm PFL 93
+1 Morty's Conviction TEF 155
+2 Brave Bangle WHT 80
+1 Treasure Tracker PRE 131
+2 Boss's Orders PAL 172
+2 Team Rocket's Factory DRI 173
+1 Buddy-Buddy Poffin ASC 184
+2 Team Rocket's Transceiver DRI 178
+2 Lucky Helmet TWM 158
+1 Custom Vest DLR 91
+3 Team Rocket's Petrel ASC 207
+2 Lillie's Determination MEG 119
+3 Crispin SCR 133
+2 Ultra Ball MEG 131
+
+Energy: 4
+1 Voltaic {L} Energy PBL 84
+3 Basic {L} Energy MEE 12
+10 Basic {R} Energy MEE 10
+1 Nitro {R} Energy CRI 86
+
+Total Cards: 60
