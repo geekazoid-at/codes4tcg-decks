@@ -1,0 +1,29 @@
+Pokémon: 7
+4 Magmar DLR 20
+4 Electabuzz DLR 30
+1 Fezandipiti ex ASC 288
+1 Dunsparce TEF 128
+1 Dudunsparce TEF 129
+4 Magmortar DLR 21
+4 Electivire DLR 31
+
+Trainer: 13
+3 Ultra Ball PLF 122
+2 Night Stretcher MEG 173
+4 Lillie's Determination MEG 169
+4 Adventure Lantern DLR 126
+1 Switch PFL 123
+1 Max Rod PRE 116
+4 Poké Pad POR 113
+1 Lana's Aid TWM 207
+1 Iris's Fighting Spirit ASC 292
+2 Hassel TWM 205
+3 Energy Retrieval CRI 108
+1 Boss's Orders RCL 189
+2 Levincia DRI 244
+
+Energy: 2
+6 Basic {L} Energy MEE 12
+6 Basic {R} Energy MEE 10
+
+Total Cards: 60
