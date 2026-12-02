@@ -1,0 +1,31 @@
+Pokémon: 8
+2 Articuno MEP 97
+1 Latias ex SSP 239
+3 Zapdos MEP 98
+3 Moltres PFL 14
+4 Chansey TWM 187
+1 Fezandipiti ex ASC 288
+3 Blissey ex TWM 201
+1 Mega Kangaskhan ex MEG 182
+
+Trainer: 13
+2 Boss's Orders PAL 265
+1 Heavy Baton TEF 151
+2 Night Stretcher SSP 251
+1 Xerosic's Machinations SFA 89
+1 Special Red Card CRI 113
+3 Crispin PRE 171
+2 Brave Bangle PBL 104
+3 Lively Stadium SSP 180
+4 Team Rocket's Petrel DRI 226
+3 Pokégear 3.0 UNB 233
+1 Precious Trolley SSP 185
+4 Lillie's Determination MEG 184
+1 Energy Retrieval AOR 99
+
+Energy: 3
+4 Basic {R} Energy FST 284
+5 Basic {W} Energy CRE 231
+5 Basic {L} Energy EVS 235
+
+Total Cards: 60
