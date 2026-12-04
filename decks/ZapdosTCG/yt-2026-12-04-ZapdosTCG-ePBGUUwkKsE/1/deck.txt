@@ -1,0 +1,31 @@
+Pokémon: 12
+3 Mega Rayquaza ex DLR 84
+2 Bouffalant SCR 119
+1 Bouffalant SSP 151
+2 Latias ex SSP 76
+2 Mega Audino ex ASC 172
+1 Bloodmoon Ursaluna ex TWM 141
+1 Reshiram ex WHT 20
+
+Trainer: 34
+4 Crispin SCR 133
+4 Boss's Orders MEG 114
+4 Team Rocket's Petrel ASC 207
+3 Lillie's Determination MEG 119
+1 Cyrano SSP 170
+4 Pokégear 3.0 SVI 186
+4 Team Rocket's Transceiver ASC 209
+1 Precious Trolley SSP 185
+1 Ultra Ball MEG 131
+1 Special Red Card CRI 82
+1 Switch MEG 130
+1 Jumbo Ice Cream PFL 91
+2 Lucky Helmet TWM 158
+2 Haban Berry PRE 111
+1 Community Center TWM 146
+
+Energy: 14
+8 Basic {R} Energy SVE 2
+6 Basic {L} Energy SVE 4
+
+Total Cards: 60

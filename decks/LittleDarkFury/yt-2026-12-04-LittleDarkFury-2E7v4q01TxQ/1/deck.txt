@@ -1,0 +1,25 @@
+Pokémon: 8
+2 Raging Bolt ex TEF 208
+4 Jangmo-o DLR 73
+3 Kommo-o DLR 75
+1 Dunsparce JTG 120
+2 Raging Bolt SCR 111
+1 Dunsparce TEF 128
+2 Dudunsparce TEF 129
+2 Hakamo-o DLR 74
+
+Trainer: 8
+1 Energy Recycler POR 108
+4 Rare Candy PLB 105
+4 Lillie's Determination MEG 169
+4 Dawn PFL 129
+3 Buddy-Buddy Poffin MEG 167
+1 Unfair Stamp TWM 165
+4 Poké Pad POR 113
+2 Boss's Orders RCL 189
+
+Energy: 2
+10 Basic {L} Energy MEE 12
+10 Basic {F} Energy MEE 14
+
+Total Cards: 60
