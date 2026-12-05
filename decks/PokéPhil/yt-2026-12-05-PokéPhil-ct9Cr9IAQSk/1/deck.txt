@@ -1,0 +1,25 @@
+Pokémon: 6
+1 Chi-Yu TWM 39
+1 Charcadet MEP 22
+1 Fezandipiti ex ASC 288
+3 Ceruledge ex PRE 147
+4 Tapu Koko ASC 67
+3 Charcadet SSP 32
+
+Trainer: 10
+4 Ultra Ball PLF 122
+1 Brilliant Blender SSP 164
+2 Boss's Orders RCL 200
+4 Carmine TWM 217
+2 Night Stretcher MEG 173
+2 Air Balloon MEG 166
+4 Adventure Lantern DLR 90
+2 Team Rocket's Watchtower ASC 210
+2 Naveen POR 112
+4 Poké Pad POR 113
+
+Energy: 2
+10 Basic {L} Energy MEE 4
+10 Basic {R} Energy MEE 2
+
+Total Cards: 60

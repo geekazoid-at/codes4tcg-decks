@@ -1,0 +1,33 @@
+Pokémon: 7
+2 Smoochum SSP 75
+2 Munkidori TWM 95
+2 Latias ex SSP 76
+2 Bouffalant SCR 119
+4 Mega Kangaskhan ex MEG 104
+1 Bouffalant SSP 151
+1 Lillie's Clefairy ex JTG 56
+
+Trainer: 16
+1 Nighttime Mine ASC 197
+3 Crispin SCR 133
+3 Pokégear 3.0 BLK 84
+2 Ciphermaniac's Codebreaking TEF 145
+1 Sacred Charm PFL 93
+1 Handheld Fan TWM 150
+3 Boss's Orders MEG 114
+2 Night Stretcher SFA 61
+1 Ultra Ball MEG 131
+4 Tasty Rice Ball DLR 101
+1 Judge POR 76
+1 Team Rocket's Factory DRI 173
+4 Team Rocket's Petrel DRI 176
+1 Precious Trolley SSP 185
+3 Jumbo Ice Cream PFL 91
+3 Team Rocket's Transceiver DRI 178
+
+Energy: 3
+3 Mist Energy TEF 161
+6 Basic {P} Energy MEE 5
+3 Basic {D} Energy MEE 7
+
+Total Cards: 60

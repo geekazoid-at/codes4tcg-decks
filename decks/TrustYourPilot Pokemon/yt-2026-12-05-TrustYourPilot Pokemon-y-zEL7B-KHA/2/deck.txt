@@ -1,0 +1,35 @@
+Pokémon: 9
+1 Galvantula SFA 2
+1 Galvantula ex SCR 51
+2 Latias ex SSP 76
+1 Fezandipiti ex ASC 142
+2 Bouffalant SCR 119
+2 Joltik SCR 50
+3 Mega Kangaskhan ex MEG 104
+1 Bouffalant SSP 151
+1 Bloodmoon Ursaluna ex TWM 141
+
+Trainer: 16
+1 Energy Search POR 72
+1 Night Stretcher ASC 196
+1 Crispin SCR 133
+2 Ciphermaniac's Codebreaking TEF 145
+2 Legendary Trench DLR 98
+3 Boss's Orders MEG 114
+1 Special Red Card CRI 82
+1 Ultra Ball MEG 131
+4 Tasty Rice Ball DLR 101
+3 Pokégear 3.0 SVI 186
+1 Team Rocket's Factory DRI 173
+4 Team Rocket's Petrel DRI 176
+1 Precious Trolley SSP 185
+4 Jumbo Ice Cream PFL 91
+2 Legendary Trench DLR 99
+4 Team Rocket's Transceiver DRI 178
+
+Energy: 3
+3 Mist Energy TEF 161
+4 Basic {L} Energy MEE 4
+4 Basic {G} Energy MEE 1
+
+Total Cards: 60
