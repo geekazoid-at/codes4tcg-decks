@@ -1,0 +1,32 @@
+Pokémon: 12
+1 Shaymin DRI 10
+1 Psyduck ASC 39
+2 Trumbeak PBL 67
+1 Tatsugiri TWM 131
+1 Patrat CRI 70
+4 Pikipek PBL 66
+3 Dunsparce JTG 120
+1 Dudunsparce ex JTG 121
+2 Dudunsparce TEF 129
+2 Fan Rotom SCR 118
+1 Bloodmoon Ursaluna ex TWM 141
+3 Toucannon PBL 68
+
+Trainer: 11
+4 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+4 Poké Pad POR 81
+2 Air Balloon BLK 79
+3 Boss's Orders MEG 114
+3 Judge POR 76
+2 Legendary Summit DLR 97
+2 Sacred Ash DRI 168
+1 Neutralization Zone SFA 60
+2 Legendary Summit DLR 96
+3 Rare Candy MEG 125
+
+Energy: 2
+4 Mist Energy TEF 161
+4 Spiky Energy JTG 159
+
+Total Cards: 60

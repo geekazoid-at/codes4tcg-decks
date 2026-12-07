@@ -1,0 +1,36 @@
+Pokémon: 13
+1 Fezandipiti ex ASC 288
+2 Vivillon POR 9
+2 Spewpa POR 8
+1 Rellor DRI 24
+2 Dartrix POR 11
+1 Meowth ex POR 121
+2 Scatterbug SSP 5
+3 Rowlet POR 90
+3 Decidueye ex POR 12
+1 Psyduck ASC 226
+1 Budew ASC 221
+1 Rabsca TEF 24
+1 Shaymin DRI 10
+
+Trainer: 13
+4 Forest of Vitality MEG 117
+1 Secret Box TWM 163
+2 Dawn PFL 87
+2 Night Stretcher ASC 196
+2 Air Balloon BLK 79
+4 Judge POR 76
+1 Sacred Ash DRI 168
+2 Ultra Ball 30C 128
+1 Hilda WHT 84
+4 Poké Pad 30C 126
+4 Bug Catching Set PRE 102
+2 Boss's Orders RCL 154
+3 Lillie's Determination MEG 119
+
+Energy: 3
+1 Ignition Energy PFL 124
+2 Growing {G} Energy POR 86
+4 Basic {G} Energy MEE 9
+
+Total Cards: 60

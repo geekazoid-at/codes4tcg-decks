@@ -1,0 +1,29 @@
+Pokémon: 18
+1 Genesect SFA 40
+3 Yanmega ex DRI 3
+2 Applin TWM 17
+3 Yanma DRI 2
+2 Hydrapple DRI 18
+2 Budew ASC 16
+2 Dipplin PRE 10
+3 Meowth ex POR 62
+
+Trainer: 29
+1 Air Balloon BLK 79
+1 Prime Catcher PRE 119
+4 Bug Catching Set PRE 102
+2 Festival Grounds TWM 149
+2 Air Balloon ASC 181
+3 Boss's Orders ASC 183
+4 Lillie's Determination ASC 192
+1 Lana's Aid TWM 155
+1 Night Stretcher ASC 196
+3 Poké Pad POR 81
+2 Energy Recycler DRI 164
+2 Forest of Vitality ASC 188
+3 Ultra Ball ASC 213
+
+Energy: 13
+13 Basic {G} Energy SVE 1
+
+Total Cards: 60

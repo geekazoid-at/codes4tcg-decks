@@ -1,0 +1,30 @@
+Pokémon: 8
+1 Meowth ex POR 62
+1 Mew ex 30C 66
+3 Talonflame ex DLR 88
+2 Latias ex SSP 76
+4 Pikipek PBL 66
+1 Fezandipiti ex ASC 142
+4 Mega Kangaskhan ex MEG 104
+4 Toucannon PBL 68
+
+Trainer: 12
+3 Lillie's Determination MEG 119
+2 Gravity Mountain SSP 177
+4 Dusk Ball SSP 175
+3 Boss's Orders MEG 114
+2 Brave Bangle WHT 80
+1 Cyrano SSP 170
+1 Switch MEG 130
+4 Ultra Ball MEG 131
+2 Judge POR 76
+3 Accompanying Flute TWM 142
+3 Hilda WHT 84
+4 Rare Candy MEG 125
+
+Energy: 3
+3 Spiky Energy JTG 159
+4 Ignition Energy WHT 86
+1 Legacy Energy TWM 167
+
+Total Cards: 60
