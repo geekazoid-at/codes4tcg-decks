@@ -1,0 +1,33 @@
+Pokémon: 7
+1 Fezandipiti ex ASC 288
+1 Reshiram ex WHT 166
+1 Ethan's Ho-Oh ex DRI 230
+2 Mega Audino ex ASC 253
+3 Mega Rayquaza ex DLR 138
+3 Bouffalant PR-SV 136
+2 Latias ex SSP 239
+
+Trainer: 17
+3 Boss's Orders RCL 189
+1 Precious Trolley SSP 185
+2 Lillie's Determination MEG 169
+1 Adventure Lantern DLR 126
+3 Energy Switch ROS 109
+2 Legendary Pyroduct DLR 95
+3 Jumbo Ice Cream CRI 109
+1 Switch PFL 123
+1 Ultra Ball PLF 122
+3 Pokégear 3.0 UNB 233
+1 Night Stretcher MEG 173
+1 Aarune DLR 139
+2 Legendary Pyroduct DLR 94
+1 Special Red Card CRI 113
+4 Team Rocket's Petrel DRI 226
+1 Cyrano SSP 230
+4 Team Rocket's Transceiver ASC 263
+
+Energy: 2
+5 Basic {L} Energy MEE 12
+8 Basic {R} Energy MEE 10
+
+Total Cards: 60
