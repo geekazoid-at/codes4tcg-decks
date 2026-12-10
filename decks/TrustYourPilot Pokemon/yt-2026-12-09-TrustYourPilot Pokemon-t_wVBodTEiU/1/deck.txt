@@ -1,0 +1,37 @@
+Pokémon: 10
+1 Meowth ex POR 62
+1 Shaymin DRI 10
+1 Psyduck ASC 39
+3 Azurill DLR 80
+3 Slaking ex SSP 147
+2 Vigoroth SSP 146
+4 Slakoth SSP 145
+1 Fezandipiti ex SFA 38
+2 Fan Rotom SCR 118
+1 Bloodmoon Ursaluna ex TWM 141
+
+Trainer: 16
+3 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+2 Black Belt's Training ASC 255
+3 Poké Pad POR 81
+2 Air Balloon BLK 79
+3 Boss's Orders MEG 114
+1 Special Red Card CRI 82
+1 Night Stretcher SFA 61
+2 Switch MEG 130
+3 Ultra Ball MEG 131
+1 Colress's Tenacity SFA 57
+1 Judge POR 76
+3 Team Rocket's Watchtower DRI 180
+1 Custom Vest DLR 91
+1 Hilda WHT 84
+3 Rare Candy MEG 125
+
+Energy: 4
+2 Spiky Energy JTG 159
+2 Ignition Energy WHT 86
+1 Legacy Energy TWM 167
+2 Boomerang Energy TWM 166
+
+Total Cards: 60
