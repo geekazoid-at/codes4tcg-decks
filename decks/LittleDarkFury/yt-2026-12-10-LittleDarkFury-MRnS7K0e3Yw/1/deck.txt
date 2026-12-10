@@ -1,0 +1,36 @@
+Pokémon: 21
+4 Mega Kangaskhan ex MEG 104
+3 Meowth ex POR 62
+2 Teal Mask Ogerpon ex TWM 25
+2 Latias ex SSP 76
+2 Lillie's Clefairy ex JTG 56
+1 Wellspring Mask Ogerpon ex TWM 64
+1 Talonflame ex DLR 88
+1 Chien-Pao SSP 56
+1 Passimian SSP 111
+1 Fezandipiti ex ASC 142
+1 Gouging Fire SSP 38
+1 Moltres PFL 14
+1 Ethan's Ho-Oh ex DRI 39
+
+Trainer: 25
+4 Crispin SCR 133
+2 Cyrano SSP 170
+2 Boss's Orders MEG 114
+1 Ciphermaniac's Codebreaking TEF 145
+1 Judge POR 76
+4 Energy Switch MEG 115
+4 Ultra Ball MEG 131
+2 Night Stretcher ASC 196
+1 Special Red Card CRI 82
+1 Hero's Cape TEF 152
+3 Area Zero Underdepths SCR 131
+
+Energy: 14
+5 Basic {G} Energy SVE 1
+4 Basic {R} Energy SVE 2
+3 Basic {P} Energy SVE 5
+1 Basic {F} Energy SVE 6
+1 Basic {W} Energy SVE 3
+
+Total Cards: 60
