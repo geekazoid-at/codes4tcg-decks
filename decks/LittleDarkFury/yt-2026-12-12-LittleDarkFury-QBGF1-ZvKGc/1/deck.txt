@@ -1,0 +1,39 @@
+Pokémon: 12
+1 Galvantula ex SCR 168
+1 Bloodmoon Ursaluna ex PRE 168
+1 Terapagos ex PRE 169
+1 Fezandipiti ex SFA 92
+1 Galvantula SFA 2
+1 Iron Leaves ex TEF 203
+2 Meowth ex POR 121
+2 Joltik SCR 150
+2 Wellspring Mask Ogerpon ex TWM 213
+1 Lillie's Clefairy ex JTG 173
+2 Pikachu ex SSP 238
+2 Latias ex SSP 239
+
+Trainer: 15
+4 Boss's Orders RCL 189
+4 Crispin SCR 164
+1 Precious Trolley SSP 185
+1 Legendary Pyroduct DLR 95
+1 Energy Search SVI 172
+2 Ultra Ball PLF 122
+3 Pokégear 3.0 UNB 233
+1 Light Ball ASC 191
+1 Night Stretcher MEG 173
+1 Gravity Mountain SSP 250
+1 Aarune DLR 139
+1 Legendary Pyroduct DLR 94
+1 Special Red Card CRI 113
+4 Team Rocket's Petrel DRI 226
+4 Team Rocket's Transceiver ASC 263
+
+Energy: 5
+4 Basic {G} Energy GRI 167
+4 Basic {L} Energy GRI 168
+2 Basic {W} Energy CIN 124
+1 Basic {P} Energy SUM 162
+2 Basic {M} Energy SUM 163
+
+Total Cards: 60
