@@ -1,0 +1,30 @@
+Pokémon: 6
+4 Duraludon PRE 69
+1 Relicanth TEF 84
+3 Dunsparce JTG 120
+1 Dudunsparce ex JTG 121
+2 Dudunsparce TEF 129
+3 Archaludon ex SSP 130
+
+Trainer: 16
+4 Lillie's Determination MEG 119
+1 Sacred Charm PFL 93
+2 Prism Tower CRI 80
+1 Full Metal Lab TEF 148
+3 Boss's Orders MEG 114
+1 Special Red Card CRI 82
+1 Night Stretcher SFA 61
+4 Ultra Ball MEG 131
+4 Tasty Rice Ball DLR 101
+1 Judge POR 76
+4 Team Rocket's Petrel DRI 176
+1 Custom Vest DLR 91
+1 Tremendous Bomb PBL 82
+1 Precious Trolley SSP 185
+3 Jumbo Ice Cream PFL 91
+4 Team Rocket's Transceiver DRI 178
+
+Energy: 1
+10 Basic {M} Energy MEE 8
+
+Total Cards: 60
