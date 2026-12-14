@@ -1,0 +1,27 @@
+Pokémon: 6
+3 Ceruledge ex PRE 147
+1 Fezandipiti ex ASC 288
+2 Lunatone MEG 74
+1 Charcadet PFL 19
+3 Charcadet SSP 32
+2 Solrock MEG 75
+
+Trainer: 10
+2 Boss's Orders RCL 189
+3 Carmine TWM 204
+4 Fighting Gong MEG 168
+2 Adventure Lantern DLR 126
+4 Explorer's Guidance TEF 200
+2 Buddy-Buddy Poffin MEG 167
+4 Ultra Ball PLF 122
+3 Night Stretcher MEG 173
+2 Poké Pad POR 113
+2 Prism Tower CRI 111
+
+Energy: 4
+10 Basic {F} Energy MEE 14
+1 Legacy Energy TWM 167
+2 Basic {L} Energy MEE 12
+7 Basic {R} Energy MEE 10
+
+Total Cards: 60

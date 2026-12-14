@@ -1,0 +1,33 @@
+Pokémon: 5
+1 Lillie's Clefairy ex ASC 280
+3 Mew VMAX FST 269
+1 Oricorio CRZ-GG 4
+4 Genesect V FST 255
+4 Mew V FST 251
+
+Trainer: 20
+1 Lost Vacuum LOR 217
+4 Battle VIP Pass FST 225
+1 Escape Rope BUS 163
+4 Cram-o-matic FST 229
+1 Unfair Stamp TWM 165
+1 Field Blower GRI 163
+2 Guzma BUS 143
+2 Forest Seal Stone SIT 156
+1 Salvatore TEF 202
+1 Choice Belt ASR 211
+3 Path to the Peak ASR 213
+3 Ultra Ball PLF 122
+2 Judge LOT 209
+1 Defiance Band SVI 169
+4 Acro Bike CES 178
+1 Pal Pad FLF 92
+4 Power Tablet FST 281
+4 Quick Ball SSH 216
+2 N NVI 101
+1 Air Balloon SSH 213
+
+Energy: 1
+4 Double Colorless Energy GRI 166
+
+Total Cards: 60
