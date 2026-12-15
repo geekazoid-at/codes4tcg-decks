@@ -1,0 +1,34 @@
+Pokémon: 2
+4 Talonflame ex DLR 88
+4 Mega Kangaskhan ex MEG 104
+
+Trainer: 17
+1 Counter Gain SSP 169
+4 Crispin SCR 133
+2 Lillie's Determination MEG 119
+1 Ciphermaniac's Codebreaking TEF 145
+1 Prism Tower CRI 80
+1 Kieran TWM 154
+2 Legendary Pyroduct DLR 95
+4 Acerola's Mischief MEG 113
+3 Boss's Orders MEG 114
+3 Special Red Card CRI 82
+1 Switch MEG 130
+4 Tasty Rice Ball DLR 101
+4 Ultra Ball MEG 131
+4 Pokégear 3.0 SVI 186
+2 Legendary Pyroduct DLR 94
+3 Pokémon Catcher POR 82
+1 Miracle Headset SSP 183
+
+Energy: 8
+2 Mist Energy TEF 161
+1 Basic {P} Energy MEE 5
+1 Basic {D} Energy MEE 7
+1 Basic {F} Energy MEE 6
+1 Basic {G} Energy MEE 1
+1 Basic {W} Energy MEE 3
+1 Basic {R} Energy MEE 2
+3 Spiky Energy JTG 159
+
+Total Cards: 60
