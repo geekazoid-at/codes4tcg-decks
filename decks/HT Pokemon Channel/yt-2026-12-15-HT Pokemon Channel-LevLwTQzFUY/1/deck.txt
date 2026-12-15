@@ -1,0 +1,27 @@
+Pokémon: 21
+2 Bagon JTG 112
+1 Shelgon JTG 113
+2 Salamence ex 30C 109
+4 Dragonair ASC 151
+3 Mega Dragonite ex ASC 152
+4 Kommo-o DLR 75
+4 Tatsugiri TWM 131
+1 Rayquaza ASC 153
+
+Trainer: 24
+4 Poké Pad POR 81
+4 Ultra Ball ASC 213
+4 Rare Candy MEG 125
+1 Night Stretcher ASC 196
+1 Energy Recycler DRI 164
+1 Unfair Stamp TWM 165
+4 Lillie's Determination ASC 192
+3 Gwynn PBL 78
+2 Boss's Orders ASC 183
+
+Energy: 15
+1 Basic {R} Energy SVE 2
+6 Basic {W} Energy SVE 3
+8 Basic {L} Energy SVE 4
+
+Total Cards: 60

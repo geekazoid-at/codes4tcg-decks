@@ -1,0 +1,36 @@
+Pokémon: 13
+1 Dunsparce TEF 128
+2 Dudunsparce TEF 129
+1 Fezandipiti ex SFA 92
+2 Vivillon POR 9
+2 Spewpa POR 8
+3 Rowlet SFA 3
+3 Dartrix POR 11
+1 Meowth ex POR 121
+3 Decidueye ex POR 100
+2 Scatterbug SSP 5
+1 Dunsparce JTG 120
+1 Dudunsparce ex JTG 178
+1 Relicanth TEF 84
+
+Trainer: 12
+2 Boss's Orders RCL 189
+1 Lana's Aid TWM 207
+4 Bug Catching Set TWM 143
+4 Lillie's Determination MEG 169
+3 Buddy-Buddy Poffin MEG 167
+4 Forest of Vitality POR 109
+2 Dawn PFL 129
+1 Switch PFL 123
+3 Ultra Ball PLF 122
+1 Scoop Up Cyclone PLB 95
+2 Night Stretcher MEG 173
+3 Poké Pad POR 113
+
+Energy: 4
+1 Ignition Energy PFL 124
+1 Growing {G} Energy POR 86
+3 Basic {G} Energy MEE 9
+2 Growing {G} Energy DLR 133
+
+Total Cards: 60
