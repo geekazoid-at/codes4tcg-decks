@@ -1,0 +1,36 @@
+Pokémon: 8
+2 Azurill DLR 80
+1 Latias ex SSP 76
+2 Mega Absol ex MEG 86
+3 Munkidori TWM 95
+2 Mega Kangaskhan ex MEG 104
+1 Fezandipiti ex ASC 142
+1 Pecharunt ex SFA 39
+1 Yveltal MEG 88
+
+Trainer: 19
+1 Cyrano SSP 170
+1 Aarune DLR 89
+1 Team Rocket's Watchtower DRI 180
+2 Poké Pad POR 81
+2 Janine's Secret Art PRE 112
+2 Legendary Pyroduct DLR 95
+1 Hero's Cape TEF 152
+4 Pokégear 3.0 SVI 186
+2 Mega Signal MEG 121
+2 Special Red Card CRI 82
+1 Night Stretcher ASC 196
+1 Nighttime Mine ASC 197
+1 Judge POR 76
+2 Legendary Pyroduct DLR 94
+1 Ciphermaniac's Codebreaking TEF 145
+4 Lillie's Determination MEG 119
+4 Ultra Ball MEG 131
+3 Boss's Orders MEG 114
+2 Energy Switch MEG 115
+
+Energy: 2
+9 Basic {D} Energy MEE 7
+1 Mist Energy TEF 161
+
+Total Cards: 60

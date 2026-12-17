@@ -1,0 +1,32 @@
+Pokémon: 9
+2 Cornerstone Mask Ogerpon ex PRE 160
+2 Latias ex SSP 239
+1 Tatsugiri TWM 186
+1 Fezandipiti ex ASC 288
+1 Shaymin DRI 185
+3 Paldean Tauros SSP 39
+1 Psyduck ASC 226
+3 Mega Kangaskhan ex MEG 182
+4 Tauros CRI 96
+
+Trainer: 13
+1 Glass Trumpet ASC 260
+1 Night Stretcher SSP 251
+1 Ultra Ball BRS 186
+2 Xerosic's Machinations SFA 89
+1 Special Red Card CRI 113
+3 Crispin PRE 171
+4 Area Zero Underdepths SCR 174
+4 Backtrack Badge PBL 74
+1 Gravity Gemstone SCR 137
+4 Team Rocket's Petrel DRI 226
+1 Precious Trolley SSP 185
+4 Lillie's Determination MEG 184
+3 Boss's Orders RCL 189
+
+Energy: 3
+3 Mist Energy TEF 161
+4 Basic {F} Energy GRI 169
+5 Basic {P} Energy MEW 207
+
+Total Cards: 60

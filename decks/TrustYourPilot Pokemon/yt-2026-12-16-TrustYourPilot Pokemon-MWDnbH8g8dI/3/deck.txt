@@ -1,0 +1,34 @@
+Pokémon: 8
+1 Latias ex SSP 76
+2 Mega Absol ex MEG 86
+1 Mega Audino ex ASC 172
+3 Munkidori TWM 95
+2 Mega Kangaskhan ex MEG 104
+1 Pecharunt ex SFA 39
+1 Yveltal MEG 88
+1 Mew ex 30C 66
+
+Trainer: 17
+2 Aarune DLR 89
+1 Precious Trolley SSP 185
+1 Lively Stadium SSP 180
+4 Team Rocket's Petrel DRI 176
+4 Crushing Hammer POR 71
+2 Legendary Pyroduct DLR 95
+4 Pokégear 3.0 SVI 186
+1 Special Red Card CRI 82
+2 Night Stretcher ASC 196
+1 Nighttime Mine ASC 197
+2 Judge POR 76
+4 Team Rocket's Transceiver DRI 178
+2 Janine's Secret Art SFA 59
+2 Legendary Pyroduct DLR 94
+1 Acerola's Mischief MEG 113
+2 Boss's Orders MEG 114
+3 Energy Switch MEG 115
+
+Energy: 2
+2 Prism Energy BLK 86
+8 Basic {D} Energy MEE 7
+
+Total Cards: 60

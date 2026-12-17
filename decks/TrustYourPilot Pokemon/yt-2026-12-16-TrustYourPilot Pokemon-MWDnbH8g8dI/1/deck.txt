@@ -1,0 +1,28 @@
+Pokémon: 7
+3 Munkidori TWM 95
+2 Mega Absol ex MEG 86
+1 Latias ex SSP 76
+1 Pecharunt ex SFA 39
+1 Fezandipiti ex ASC 142
+1 Yveltal MEG 88
+4 Mega Kangaskhan ex MEG 104
+
+Trainer: 13
+2 Lillie's Determination MEG 119
+4 Ciphermaniac's Codebreaking TEF 145
+1 Treasure Tracker PRE 131
+2 Legendary Pyroduct DLR 95
+4 Boss's Orders MEG 114
+2 Energy Switch MEG 115
+2 Special Red Card CRI 82
+4 Ultra Ball MEG 131
+4 Mega Rayquaza Cap DLR 100
+4 Team Rocket's Petrel DRI 176
+2 Legendary Pyroduct DLR 94
+3 Jumbo Ice Cream PFL 91
+4 Mega Signal MEG 121
+
+Energy: 1
+9 Basic {D} Energy MEE 7
+
+Total Cards: 60
