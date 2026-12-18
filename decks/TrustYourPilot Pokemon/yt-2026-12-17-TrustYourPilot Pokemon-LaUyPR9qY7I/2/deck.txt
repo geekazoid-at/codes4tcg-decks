@@ -1,0 +1,35 @@
+Pokémon: 9
+1 Meowth ex POR 62
+1 Galvantula ex SCR 51
+1 Latias ex SSP 76
+2 Raging Bolt ex TEF 123
+1 Fezandipiti ex ASC 142
+2 Cacnea DLR 4
+2 Cacturne DLR 5
+4 Joltik SCR 50
+1 Bloodmoon Ursaluna ex TWM 141
+
+Trainer: 16
+1 Energy Search POR 72
+2 Night Stretcher ASC 196
+3 Crispin SCR 133
+1 Lillie's Determination MEG 119
+3 Boss's Orders MEG 114
+1 Energy Recycler DRI 164
+1 Energy Switch MEG 115
+1 Special Red Card CRI 82
+1 Switch MEG 130
+3 Ultra Ball MEG 131
+1 Judge POR 76
+3 Team Rocket's Transceiver ASC 209
+4 Pokégear 3.0 SVI 186
+4 Team Rocket's Petrel ASC 207
+2 Team Rocket's Factory DRI 173
+1 Precious Trolley SSP 185
+
+Energy: 3
+6 Basic {L} Energy MEE 4
+2 Basic {F} Energy MEE 6
+5 Basic {G} Energy MEE 1
+
+Total Cards: 60

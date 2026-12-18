@@ -1,0 +1,32 @@
+Pokémon: 7
+3 Mega Kangaskhan ex MEG 182
+4 Cinderace MEG 28
+4 Talonflame ex DLR 124
+3 Swinub JTG 77
+2 Piloswine JTG 78
+2 Mamoswine ex JTG 174
+1 Latias ex SSP 239
+
+Trainer: 14
+1 Buddy-Buddy Poffin TWM 223
+2 Cyrano SSP 170
+4 Lillie's Determination MEG 184
+2 Rare Candy GRI 165
+2 Judge PAF 228
+2 Fighting Gong MEG 168
+1 AZ's Tranquility CRI 106
+3 Switch MEW 206
+2 Pokégear 3.0 UNB 233
+3 Boss's Orders PAL 265
+2 Night Stretcher SSP 251
+1 Jamming Tower TWM 153
+3 Hilda WHT 84
+3 Ultra Ball ASC 264
+
+Energy: 4
+5 Basic {F} Energy MEE 6
+3 Ignition Energy WHT 86
+1 Neo Upper Energy TEF 162
+1 Rocky {F} Energy POR 87
+
+Total Cards: 60
