@@ -1,0 +1,35 @@
+Pokémon: 8
+4 Maushold 30C 125
+1 Shaymin DRI 10
+3 Dunsparce JTG 120
+1 Dedenne SSP 87
+2 Dudunsparce TEF 129
+1 Fan Rotom SCR 118
+4 Tandemaus SSP 157
+2 Comfey SCR 63
+
+Trainer: 18
+1 Xerosic's Machinations SFA 64
+1 Eri TEF 146
+4 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+2 Pokégear 3.0 BLK 84
+4 Poké Pad POR 81
+2 Backtrack Badge PBL 74
+2 Lana's Aid TWM 155
+1 Air Balloon BLK 79
+1 Boss's Orders MEG 114
+1 Night Stretcher SFA 61
+1 Redeemable Ticket JTG 156
+1 Hand Trimmer TEF 150
+2 Legendary Summit DLR 97
+2 Sacred Ash DRI 168
+2 Aarune DLR 89
+1 Neutralization Zone SFA 60
+2 Legendary Summit DLR 96
+
+Energy: 2
+2 Mist Energy TEF 161
+6 Basic {P} Energy MEE 5
+
+Total Cards: 60
