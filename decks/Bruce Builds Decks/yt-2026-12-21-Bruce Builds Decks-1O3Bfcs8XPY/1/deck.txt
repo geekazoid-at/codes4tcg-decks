@@ -1,0 +1,29 @@
+Pokémon: 17
+4 Duskull SFA 18
+2 Dusclops SFA 19
+3 Dusknoir SFA 20
+3 Scyther TEF 1
+3 Scizor ex TEF 111
+1 Fezandipiti ex SFA 38
+1 Budew PRE 4
+
+Trainer: 35
+4 Lillie's Determination MEG 119
+3 Philippe CRI 79
+2 Boss's Orders MEG 114
+1 Hilda WHT 84
+4 Poké Pad ASC 198
+4 Pokégear 3.0 SVI 186
+3 Iron Defender MEG 118
+3 Ultra Ball MEG 131
+2 Rare Candy SVI 191
+2 Night Stretcher ASC 196
+1 Max Rod PRE 116
+2 Powerglass SFA 63
+4 Full Metal Lab TEF 148
+
+Energy: 8
+5 Basic {M} Energy SVE 8
+3 Basic {M} Energy SVE 8
+
+Total Cards: 60
