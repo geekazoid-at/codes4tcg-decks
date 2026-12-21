@@ -1,0 +1,32 @@
+Pokémon: 7
+3 Beldum TEF 113
+3 Metang TEF 114
+1 Prinplup PFL 28
+3 Empoleon ex PFL 70
+2 Genesect ex BLK 67
+3 Piplup PFL 27
+1 Metagross CRI 61
+
+Trainer: 17
+1 Brock's Scouting JTG 146
+2 Night Stretcher ASC 196
+1 Sacred Charm PFL 93
+2 Full Metal Lab TEF 148
+1 Air Balloon BLK 79
+2 Boss's Orders MEG 114
+1 Special Red Card CRI 82
+1 Brave Bangle WHT 80
+1 Ultra Ball MEG 131
+2 Judge POR 76
+1 Team Rocket's Factory DRI 173
+4 Team Rocket's Petrel DRI 176
+1 Custom Vest DLR 91
+1 Precious Trolley SSP 185
+2 Jumbo Ice Cream PFL 91
+4 Team Rocket's Transceiver DRI 178
+3 Rare Candy MEG 125
+
+Energy: 1
+14 Basic {M} Energy MEE 8
+
+Total Cards: 60
