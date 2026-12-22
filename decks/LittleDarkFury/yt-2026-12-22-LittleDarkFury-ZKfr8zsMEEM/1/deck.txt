@@ -1,0 +1,41 @@
+Pokémon: 14
+1 Sylveon ex SSP 86
+1 Fezandipiti ex SFA 92
+2 Eevee ex PRE 167
+1 Jolteon ex PRE 30
+1 Meowth ex POR 121
+1 Eevee SSP 143
+2 Flareon ex PRE 14
+1 Leafeon ex PRE 6
+4 Hoothoot SCR 114
+4 Noctowl SCR 115
+2 Fan Rotom SCR 118
+1 Espeon ex 30C 70
+1 Lillie's Clefairy ex JTG 173
+1 Latias ex SSP 239
+
+Trainer: 15
+2 Boss's Orders RCL 189
+3 Crispin SCR 164
+2 Tera Orb SSP 189
+1 Lillie's Determination MEG 169
+3 Buddy-Buddy Poffin MEG 167
+1 Switch PFL 123
+3 Ultra Ball PLF 122
+2 Night Stretcher MEG 173
+1 Black Belt's Training ASC 255
+2 Area Zero Underdepths SCR 174
+1 Judge DRI 222
+3 Poké Pad POR 113
+1 Sparkling Crystal SCR 142
+1 Cyrano SSP 230
+1 Glass Trumpet ASC 260
+
+Energy: 5
+2 Basic {L} Energy MEE 12
+3 Basic {R} Energy MEE 10
+2 Basic {P} Energy MEE 13
+1 Basic {G} Energy MEE 9
+2 Basic {W} Energy MEE 11
+
+Total Cards: 60
