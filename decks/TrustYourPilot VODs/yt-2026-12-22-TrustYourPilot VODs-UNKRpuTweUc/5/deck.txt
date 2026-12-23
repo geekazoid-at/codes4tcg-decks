@@ -1,0 +1,33 @@
+Pokémon: 7
+4 Azurill DLR 80
+2 Snorunt ASC 46
+3 Skrelp CRI 58
+2 Munkidori TWM 95
+1 Mega Froslass ex ASC 47
+2 Froslass TWM 53
+3 Mega Dragalge ex CRI 65
+
+Trainer: 17
+2 Enhanced Hammer TWM 148
+1 Iris's Fighting Spirit JTG 149
+2 Poké Pad POR 81
+1 Hero's Cape TEF 152
+2 Perilous Jungle TEF 156
+1 Morty's Conviction TEF 155
+1 Night Stretcher SFA 61
+3 Pokégear 3.0 BLK 84
+1 Thick Scale ASC 211
+1 Air Balloon BLK 79
+2 Judge POR 76
+2 Crispin SCR 133
+4 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+2 Switch MEG 130
+4 Ultra Ball MEG 131
+2 Boss's Orders MEG 114
+
+Energy: 2
+4 Basic {D} Energy MEE 7
+4 Basic {W} Energy MEE 3
+
+Total Cards: 60

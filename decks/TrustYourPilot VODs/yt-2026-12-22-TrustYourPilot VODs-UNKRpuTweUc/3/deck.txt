@@ -1,0 +1,32 @@
+Pokémon: 8
+2 Mega Gengar ex PFL 56
+4 Azurill DLR 80
+3 Gengar ex 30C 90
+1 Pecharunt ex SFA 39
+2 Haunter PFL 55
+1 Fezandipiti ex SFA 38
+1 Yveltal MEG 88
+4 Gastly POR 48
+
+Trainer: 14
+2 Academy at Night SFA 54
+1 Iris's Fighting Spirit JTG 149
+3 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+4 Pokégear 3.0 BLK 84
+3 Poké Pad POR 81
+2 Grimsley's Move PFL 90
+2 Boss's Orders MEG 114
+1 Special Red Card CRI 82
+2 Night Stretcher SFA 61
+4 Ultra Ball MEG 131
+1 Judge POR 76
+1 Morty's Conviction TEF 155
+3 Rare Candy MEG 125
+
+Energy: 3
+6 Basic {D} Energy MEE 7
+2 Shadowy {D} Energy PBL 83
+1 Neo Upper Energy TEF 162
+
+Total Cards: 60
