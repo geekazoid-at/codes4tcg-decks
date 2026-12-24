@@ -1,0 +1,36 @@
+Pokémon: 9
+1 Shaymin DRI 10
+3 Buneary PFL 83
+4 Dunsparce JTG 120
+1 Dudunsparce ex JTG 121
+1 Hop's Cramorant JTG 138
+3 Dudunsparce TEF 129
+1 Fan Rotom SCR 118
+3 Mega Lopunny ex PFL 84
+1 Celebi MEG 12
+
+Trainer: 15
+4 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+4 Poké Pad POR 81
+2 Air Balloon BLK 79
+1 Battle Cage PFL 85
+2 Boss's Orders MEG 114
+1 Night Stretcher SFA 61
+1 Zinnia's Trust DLR 103
+2 Switch MEG 130
+2 Wally's Compassion MEG 132
+3 Judge POR 76
+2 Legendary Summit DLR 97
+1 Sacred Ash DRI 168
+2 Legendary Summit DLR 96
+2 Hilda WHT 84
+
+Energy: 5
+2 Mist Energy TEF 161
+2 Basic {G} Energy MEE 1
+1 Enriching Energy SSP 191
+2 Spiky Energy JTG 159
+2 Ignition Energy WHT 86
+
+Total Cards: 60

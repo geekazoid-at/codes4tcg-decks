@@ -1,0 +1,31 @@
+Pokémon: 7
+4 Mega Kangaskhan ex MEG 182
+1 Fezandipiti ex SFA 92
+2 Delibird CRI 18
+2 Mega Rayquaza ex DLR 138
+2 Bouffalant SCR 119
+1 Moltres PFL 14
+2 Latias ex SSP 239
+
+Trainer: 15
+3 Boss's Orders RCL 189
+3 Crispin SCR 164
+1 Precious Trolley SSP 185
+1 Lillie's Determination MEG 169
+3 Adventure Lantern DLR 126
+1 Legendary Pyroduct DLR 95
+2 Jumbo Ice Cream CRI 109
+1 Switch PFL 123
+1 Ultra Ball PLF 122
+2 Pokégear 3.0 UNB 233
+1 Night Stretcher MEG 173
+1 Legendary Pyroduct DLR 94
+2 Special Red Card CRI 113
+4 Team Rocket's Petrel DRI 226
+4 Team Rocket's Transceiver ASC 263
+
+Energy: 2
+8 Basic {L} Energy MEE 12
+8 Basic {R} Energy MEE 10
+
+Total Cards: 60

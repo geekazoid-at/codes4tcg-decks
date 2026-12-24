@@ -1,0 +1,26 @@
+Pokémon: 13
+4 Mega Rayquaza ex DLR 84
+2 Articuno 30C 18
+2 Moltres 30C 11
+2 Zapdos 30C 55
+2 Latias ex SSP 76
+1 Bloodmoon Ursaluna ex TWM 141
+
+Trainer: 31
+4 Adventure Lantern DLR 90
+4 Energy Switch MEG 115
+2 Night Stretcher ASC 196
+2 Pokégear 3.0 BLK 84
+2 Team Rocket's Transceiver ASC 209
+1 Precious Trolley SSP 185
+2 Lively Stadium SSP 180
+4 Team Rocket's Petrel ASC 207
+4 Lillie's Determination ASC 192
+3 Boss's Orders ASC 183
+3 Crispin PRE 105
+
+Energy: 16
+8 Basic {R} Energy SVE 2
+8 Basic {L} Energy SVE 4
+
+Total Cards: 60

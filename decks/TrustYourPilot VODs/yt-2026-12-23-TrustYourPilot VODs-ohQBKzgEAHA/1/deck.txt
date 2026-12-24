@@ -1,0 +1,32 @@
+Pokémon: 10
+1 Wimpod DLR 10
+3 Lilligant JTG 7
+3 Petilil BLK 6
+1 Celebi MEG 12
+4 Cacnea DLR 4
+4 Cacturne DLR 5
+1 Fezandipiti ex SFA 38
+1 Mega Golisopod ex DLR 11
+1 Rellor TEF 23
+1 Rabsca TEF 24
+
+Trainer: 14
+2 Forest of Vitality MEG 117
+3 Bug Catching Set TWM 143
+4 Accompanying Flute TWM 142
+1 Unfair Stamp TWM 165
+2 Poké Pad POR 81
+4 Morty's Conviction TEF 155
+2 Night Stretcher SFA 61
+2 Air Balloon BLK 79
+1 Judge POR 76
+1 Lana's Aid TWM 155
+2 Buddy-Buddy Poffin TEF 144
+2 Brave Bangle WHT 80
+4 Lillie's Determination MEG 119
+3 Boss's Orders MEG 114
+
+Energy: 1
+7 Basic {G} Energy MEE 1
+
+Total Cards: 60

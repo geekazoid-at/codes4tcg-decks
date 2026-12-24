@@ -1,0 +1,29 @@
+Pokémon: 8
+4 Fennekin CRI 11
+1 Meowth ex POR 121
+2 Braixen CRI 12
+2 Mega Delphox ex PBL 8
+2 Oricorio ex MEP 24
+1 Shaymin DRI 10
+3 Delphox CRI 13
+1 Tatsugiri TWM 186
+
+Trainer: 13
+2 Boss's Orders RCL 189
+2 Wally's Compassion MEG 186
+1 Unfair Stamp TWM 165
+4 Lillie's Determination MEG 169
+2 Air Balloon MEG 166
+3 Buddy-Buddy Poffin MEG 167
+4 Rare Candy PLB 105
+2 Energy Retrieval CRI 108
+4 Ultra Ball PLF 122
+2 Night Stretcher MEG 173
+2 Poké Pad POR 113
+2 Team Rocket's Petrel DRI 226
+1 Blowtorch PFL 117
+
+Energy: 1
+13 Basic {R} Energy MEE 10
+
+Total Cards: 60

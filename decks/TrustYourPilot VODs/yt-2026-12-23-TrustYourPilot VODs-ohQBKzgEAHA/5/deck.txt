@@ -1,0 +1,35 @@
+Pokémon: 8
+1 Galvantula ex SCR 51
+1 Galvantula SFA 2
+2 Joltik SCR 50
+2 Lillie's Clefairy ex JTG 56
+1 Meowth ex POR 62
+1 Psyduck ASC 39
+3 Chansey TWM 133
+3 Blissey ex TWM 134
+
+Trainer: 17
+2 Legendary Summit DLR 97
+1 Iris's Fighting Spirit JTG 149
+4 Poké Pad POR 81
+1 Prime Catcher TEF 157
+1 Morty's Conviction TEF 155
+2 Night Stretcher SFA 61
+1 Special Red Card CRI 82
+1 Prism Tower CRI 80
+2 Judge POR 76
+1 Sacred Ash DRI 168
+2 Lillie's Pearl JTG 151
+2 Legendary Summit DLR 96
+2 Crispin SCR 133
+4 Lillie's Determination MEG 119
+2 Switch MEG 130
+4 Ultra Ball MEG 131
+2 Boss's Orders MEG 114
+
+Energy: 3
+2 Basic {P} Energy MEE 5
+5 Basic {L} Energy MEE 4
+5 Basic {G} Energy MEE 1
+
+Total Cards: 60

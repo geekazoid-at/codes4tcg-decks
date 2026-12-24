@@ -1,0 +1,32 @@
+Pokémon: 7
+1 Shaymin DRI 10
+2 Azurill DLR 80
+4 Drakloak TWM 129
+2 Munkidori TWM 95
+4 Dreepy TWM 128
+3 Dragapult ex TWM 130
+1 Fezandipiti ex ASC 142
+
+Trainer: 15
+1 Risky Ruins MEG 127
+2 Night Stretcher ASC 196
+2 Crispin SCR 133
+4 Buddy-Buddy Poffin TEF 144
+4 Lillie's Determination MEG 119
+3 Poké Pad POR 81
+2 Legendary Trench DLR 98
+3 Boss's Orders MEG 114
+4 Dragon Elixir SSP 172
+3 Ultra Ball MEG 131
+2 Judge POR 76
+1 Unfair Stamp TWM 165
+1 Thick Scale ASC 211
+1 Custom Vest DLR 91
+2 Legendary Trench DLR 99
+
+Energy: 3
+3 Basic {P} Energy MEE 5
+2 Basic {D} Energy MEE 7
+3 Basic {R} Energy MEE 2
+
+Total Cards: 60
