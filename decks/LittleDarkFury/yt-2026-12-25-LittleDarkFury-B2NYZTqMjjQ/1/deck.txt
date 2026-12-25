@@ -1,0 +1,18 @@
+Pokémon: 4
+4 Mega Abomasnow ex MEG 157
+1 Kyogre MEG 34
+4 Cinderace MEG 28
+4 Snover MEG 140
+
+Trainer: 5
+2 Hilda WHT 171
+2 Surfing Beach CRI 114
+3 Ultra Ball PLF 122
+4 Larry's Skill PRE 139
+3 Dawn PFL 129
+
+Energy: 2
+1 Legacy Energy TWM 167
+32 Basic {W} Energy MEE 11
+
+Total Cards: 60
