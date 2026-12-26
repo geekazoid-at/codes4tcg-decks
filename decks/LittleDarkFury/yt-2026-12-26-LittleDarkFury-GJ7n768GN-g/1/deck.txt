@@ -1,0 +1,28 @@
+Pokémon: 7
+1 Shaymin DRI 10
+4 Cynthia's Gible DRI 102
+1 Cynthia's Spiritomb DRI 129
+3 Cynthia's Roserade DRI 8
+4 Cynthia's Gabite DRI 103
+3 Cynthia's Garchomp ex DRI 215
+4 Cynthia's Roselia DRI 7
+
+Trainer: 11
+3 Harlequin WHT 163
+2 Fighting Gong MEG 168
+3 Cynthia's Power Weight DRI 162
+2 Premium Power Pro MEG 174
+4 Lillie's Determination MEG 169
+4 Buddy-Buddy Poffin MEG 167
+2 Hilda WHT 171
+3 Team Rocket's Watchtower DRI 180
+1 Surfer ASC 293
+4 Poké Pad POR 113
+4 Boss's Orders RCL 189
+
+Energy: 3
+3 Rocky {F} Energy POR 87
+4 Basic {F} Energy MEE 14
+1 Neo Upper Energy TEF 162
+
+Total Cards: 60
