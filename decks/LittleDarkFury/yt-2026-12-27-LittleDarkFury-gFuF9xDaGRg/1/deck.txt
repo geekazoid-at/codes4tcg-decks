@@ -1,0 +1,34 @@
+Pokémon: 21
+4 Mega Kangaskhan ex MEG 104
+3 Slakoth SSP 145
+2 Vigoroth SSP 146
+3 Slaking ex SSP 147
+3 Talonflame ex DLR 88
+2 Meowth ex POR 62
+2 Latias ex SSP 76
+1 Fezandipiti ex ASC 142
+1 Bloodmoon Ursaluna ex TWM 141
+
+Trainer: 32
+4 Lillie's Determination MEG 119
+3 Boss's Orders MEG 114
+3 Hilda WHT 84
+2 Cyrano SSP 170
+1 Black Belt's Training JTG 143
+1 Dawn PFL 87
+1 Aarune DLR 89
+4 Ultra Ball MEG 131
+3 Rare Candy MEG 125
+2 Buddy-Buddy Poffin TEF 144
+2 Switch MEG 130
+1 Special Red Card CRI 82
+1 Night Stretcher ASC 196
+2 Legendary Pyroduct DLR 94
+2 Legendary Pyroduct DLR 95
+
+Energy: 7
+4 Ignition Energy WHT 86
+2 Boomerang Energy TWM 166
+1 Neo Upper Energy TEF 162
+
+Total Cards: 60
