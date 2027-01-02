@@ -1,0 +1,25 @@
+Pokémon: 9
+4 Team Rocket's Murkrow DRI 127
+4 Team Rocket's Honchkrow ASC 127
+1 Team Rocket's Articuno DRI 51
+
+Trainer: 43
+4 Team Rocket's Proton DRI 177
+4 Team Rocket's Giovanni DRI 174
+4 Team Rocket's Petrel DRI 176
+4 Team Rocket's Archer DRI 170
+4 Team Rocket's Ariana DRI 171
+4 Team Rocket's Transceiver DRI 178
+4 Night Stretcher ASC 196
+4 Pokégear 3.0 SVI 186
+3 Poké Pad POR 81
+1 Roto-Stick PRE 127
+1 Miracle Headset SSP 183
+3 Brave Bangle WHT 80
+3 Team Rocket's Factory DRI 173
+
+Energy: 8
+4 Ignition Energy WHT 86
+4 Team Rocket's Energy DRI 182
+
+Total Cards: 60

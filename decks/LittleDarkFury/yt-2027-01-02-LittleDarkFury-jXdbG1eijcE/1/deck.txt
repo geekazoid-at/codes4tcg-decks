@@ -1,0 +1,36 @@
+Pokémon: 20
+4 Torchic DRI 40
+2 Combusken DRI 41
+3 Blaziken ex JTG 24
+1 Blaziken DRI 42
+1 Electrike PBL 23
+1 Electrike MEG 49
+2 Mega Manectric ex MEG 50
+2 Meowth ex POR 62
+1 Stunfisk ASC 62
+1 Mew ex 30C 66
+1 Fezandipiti ex ASC 142
+1 Budew ASC 16
+
+Trainer: 30
+4 Lillie's Determination MEG 119
+2 Team Rocket's Petrel DRI 176
+2 Boss's Orders MEG 114
+1 Hilda WHT 84
+1 Dawn PFL 87
+4 Buddy-Buddy Poffin TEF 144
+4 Ultra Ball MEG 131
+3 Poké Pad POR 81
+3 Rare Candy MEG 125
+2 Night Stretcher ASC 196
+1 Adventure Lantern DLR 90
+1 Unfair Stamp TWM 165
+1 Air Balloon ASC 181
+1 Prism Tower CRI 80
+
+Energy: 10
+5 Basic {L} Energy SVE 4
+3 Basic {R} Energy SVE 2
+2 Basic {L} Energy SVE 4
+
+Total Cards: 60

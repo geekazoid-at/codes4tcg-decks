@@ -1,0 +1,31 @@
+Pokémon: 9
+2 Rotom ex PFL 111
+2 Heat Rotom DRI 43
+2 Rotom DRI 77
+2 Eelektrik BLK 114
+2 Rotom ASC 92
+2 Tynamo BLK 113
+1 Lillie's Clefairy ex JTG 173
+1 Fezandipiti ex ASC 288
+2 Mow Rotom DRI 9
+
+Trainer: 14
+4 Counter Gain ASC 259
+1 Ultra Ball PLF 122
+1 Treasure Tracker PRE 131
+2 Night Stretcher MEG 173
+4 Lillie's Determination MEG 169
+4 Lucky Helmet TWM 158
+3 Brave Bangle WHT 80
+4 Air Balloon MEG 166
+4 Buddy-Buddy Poffin MEG 167
+1 Brave Bangle PBL 104
+2 Iris's Fighting Spirit JTG 180
+4 Poké Pad POR 113
+1 Hassel TWM 205
+2 Boss's Orders RCL 189
+
+Energy: 1
+7 Basic {L} Energy MEE 12
+
+Total Cards: 60
